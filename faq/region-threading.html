@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <meta name="description"
         content="A simple explanation of how RV region threading groups nearby chunks and runs work in parallel." />
-    <meta property="og:title" content="How RV region threading Handles Chunks | RefinedVanilla FAQ" />
+    <meta property="og:title" content="How Region Threading Works | RefinedVanilla FAQ" />
     <meta property="og:description"
         content="A simple explanation of how RV region threading groups nearby chunks and runs work in parallel" />
     <meta property="og:type" content="article" />
@@ -14,7 +14,7 @@
     <meta property="og:image" content="https://www.refinedvanilla.net/assets/img/main/hero.jpg" />
     <meta property="og:site_name" content="Refined Vanilla" />
     <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:title" content="How RV region threading Handles Chunks | RefinedVanilla FAQ" />
+    <meta name="twitter:title" content="How Region Threading Works | RefinedVanilla FAQ" />
     <meta name="twitter:description"
         content="A simple explanation of how RV region threading groups nearby chunks and runs work in parallel." />
     <meta name="twitter:image" content="https://www.refinedvanilla.net/assets/img/main/hero.jpg" />
@@ -74,27 +74,19 @@
     <main id="main" class="container">
         <article class="post-wrapper">
             <div class="post-header">
-                <div class="blog-meta">Servers · FAQ</div><h1>EU, NA and region threading</h1>
-                <p class="blog-excerpt">Two regional worlds, one community. Geographic regions and server tick regions are different things.</p>
+                <div class="blog-meta">Server · FAQ</div><h1>How region threading works</h1>
+                <p class="blog-excerpt">How Ruthenium processes different parts of one Minecraft world in parallel.</p>
             </div>
             <div class="post-body">
-                <h2>Which server should I join?</h2>
-                <p>EU is the persistent main world, running 26.2 and accepting 26.3 Java clients. NA is a separate 26.3 test world.
-                Pick a region using the <a href="../join/index.html">join guide</a>. NA may offer a shorter network route for North American players; latency depends on your connection.</p>
-                <h2>What is shared?</h2>
-                <p>Community chat, ranks and social features connect the regions. Worlds, inventories, items and XP stay separate.
-                The [EU] and [NA] labels show the world someone is playing in. Use /rvservers for information and /na or /eu to switch.</p>
+                <h2>Where is the server hosted?</h2>
+                <p>RefinedVanilla has one main server hosted in North America. Java and Bedrock players <a href="../join/index.html">join the same world</a>.</p>
                 <h2>What software runs RV?</h2>
                 <p>RV runs Ruthenium, our custom server software based on Fabric.</p>
                 <h2>What does region threading mean?</h2>
-                <p>Within each server, nearby activity is grouped into tick regions. Independent regions can run in parallel while ownership rules control access to world state.
-                This is unrelated to choosing Europe or North America and does not make those servers share a world.</p>
+                <p>Ruthenium groups nearby chunks into tick regions. Independent regions can run in parallel, so activity at one base can be processed at the same time as activity at a distant base.</p>
                 <h2>Are all vanilla mechanics identical?</h2>
                 <p>Preserving vanilla gameplay is a goal, not a guarantee for every contraption. Region boundaries, configuration and plugins can affect behavior.
                 Report a reproducible example in Discord rather than relying on an older blanket compatibility claim.</p>
-                <h2>Do regional rules differ?</h2>
-                <p>EU permits Nether roof access; NA restricts roof access and new building. NA is currently used for version testing.
-                Read current announcements before making assumptions about test-world status.</p>
             </div>
         </article>
     </main>
